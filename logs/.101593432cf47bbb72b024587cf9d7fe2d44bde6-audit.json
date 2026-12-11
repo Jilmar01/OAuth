@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 10
+    },
+    "auditLog": "C:\\Users\\USER\\Documents\\ESPE7\\AplicacionesDistribuidas\\Parcial2\\Clase OAuth\\logs\\.101593432cf47bbb72b024587cf9d7fe2d44bde6-audit.json",
+    "files": [
+        {
+            "date": 1797009128803,
+            "name": "C:\\Users\\USER\\Documents\\ESPE7\\AplicacionesDistribuidas\\Parcial2\\Clase OAuth\\logs\\application-2026-12-11.log",
+            "hash": "2fec919730147e26f012dd77b9f8b7ce5772b9d02de6032110c58663a0e3c84a"
+        }
+    ],
+    "hashType": "sha256"
+}

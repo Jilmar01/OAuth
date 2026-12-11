@@ -1,0 +1,56 @@
+2026-12-11T17:21:54.125Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:22:02.019Z [HTTP]: GET / 304 - - 7.237 ms
+2026-12-11T17:22:07.665Z [HTTP]: GET /login 304 - - 1.006 ms
+2026-12-11T17:22:09.318Z [HTTP]: GET /auth/google 302 0 - 0.696 ms
+2026-12-11T17:22:10.270Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN inicio sesion
+2026-12-11T17:22:10.272Z [HTTP]: GET /auth/google/callback?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Abco6Un6SgL78veNShm4Ru8AOey7uIM3E-_ewGsDTdrKiycLGB9FTsY1jX-z3nrRM-imBw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&hd=espe.edu.ec&prompt=none 302 98 - 529.708 ms
+2026-12-11T17:22:10.278Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto su perfil
+2026-12-11T17:22:10.279Z [HTTP]: GET /profile 304 - - 1.527 ms
+2026-12-11T17:22:20.605Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto cursos
+2026-12-11T17:22:20.606Z [HTTP]: GET /courses 200 107 - 0.618 ms
+2026-12-11T17:22:25.813Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto su perfil
+2026-12-11T17:22:25.814Z [HTTP]: GET /profile 304 - - 1.409 ms
+2026-12-11T17:23:35.420Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:23:37.668Z [HTTP]: GET /logout 500 1624 - 1.718 ms
+2026-12-11T17:23:41.347Z [HTTP]: GET / 304 - - 6.604 ms
+2026-12-11T17:23:42.694Z [HTTP]: GET /login 304 - - 0.887 ms
+2026-12-11T17:23:44.919Z [HTTP]: GET /auth/google 302 0 - 0.818 ms
+2026-12-11T17:23:45.811Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN inicio sesion
+2026-12-11T17:23:45.813Z [HTTP]: GET /auth/google/callback?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Abco6Unm6Bkl0QrRjYR2BCHrPeM2Gzgj5CgmKljxJZL_ig0g6B4cAyQM2s2T62XPSv0LIw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid&authuser=0&hd=espe.edu.ec&prompt=none 302 98 - 556.833 ms
+2026-12-11T17:23:45.818Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto su perfil
+2026-12-11T17:23:45.819Z [HTTP]: GET /profile 304 - - 1.472 ms
+2026-12-11T17:23:47.815Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN cerro sesion
+2026-12-11T17:23:47.816Z [HTTP]: GET /logout 302 91 - 0.894 ms
+2026-12-11T17:23:47.822Z [HTTP]: GET / 304 - - 0.981 ms
+2026-12-11T17:25:33.000Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:25:38.640Z [WARN]: 404 - Ruta no encontrada /dsa
+2026-12-11T17:25:38.642Z [HTTP]: GET /dsa 404 20 - 1.623 ms
+2026-12-11T17:26:00.279Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:26:03.376Z [WARN]: 404 - Ruta no encontrada /dsa
+2026-12-11T17:26:03.378Z [HTTP]: GET /dsa 404 20 - 1.509 ms
+2026-12-11T17:26:06.401Z [HTTP]: GET /profile 302 96 - 1.591 ms
+2026-12-11T17:26:06.413Z [HTTP]: GET /login 304 - - 7.374 ms
+2026-12-11T17:26:08.635Z [HTTP]: GET /auth/google 302 0 - 0.621 ms
+2026-12-11T17:26:09.484Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN inicio sesion
+2026-12-11T17:26:09.485Z [HTTP]: GET /auth/google/callback?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Abco6Ukf36_deeVjh5R1s6tVTqB84iSszFAXaO2D4gXPE-ZNKvLX9kEk64XmwLmjTmqLYQ&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&hd=espe.edu.ec&prompt=none 302 98 - 519.360 ms
+2026-12-11T17:26:09.490Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto su perfil
+2026-12-11T17:26:09.491Z [HTTP]: GET /profile 200 553 - 1.419 ms
+2026-12-11T17:26:11.620Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN cerro sesion
+2026-12-11T17:26:11.621Z [HTTP]: GET /logout 302 91 - 0.890 ms
+2026-12-11T17:26:11.626Z [HTTP]: GET / 304 - - 0.731 ms
+2026-12-11T17:26:35.221Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:26:37.035Z [HTTP]: GET /login 304 - - 7.055 ms
+2026-12-11T17:26:38.007Z [HTTP]: GET /auth/google 302 0 - 0.671 ms
+2026-12-11T17:26:39.937Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN inicio sesion
+2026-12-11T17:26:39.939Z [HTTP]: GET /auth/google/callback?iss=https%3A%2F%2Faccounts.google.com&code=4%2F0Abco6UlaJP7tPSpkkEJJb-64M9EXVBlUNmgzpYqp5kQGBjIb49bsvVRobYzzjgsORrzXhw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile&authuser=0&hd=espe.edu.ec&prompt=none 302 98 - 506.497 ms
+2026-12-11T17:26:39.945Z [INFO]: Usuario JILMAR IVAN GONZALEZ LOJAN consulto su perfil
+2026-12-11T17:26:39.946Z [HTTP]: GET /profile 304 - - 1.404 ms
+2026-12-11T17:26:43.303Z [ERROR]: Error no controlado: Cannot read properties of null (reading 'displayName')
+2026-12-11T17:26:43.304Z [HTTP]: GET /logout 500 25 - 1.346 ms
+2026-12-11T17:27:05.045Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:29:16.625Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:29:45.904Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:31:29.118Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:32:26.002Z [INFO]: Servidor iniciado en http://localhost:3000
+2026-12-11T17:32:56.617Z [HTTP]: GET /logs/resumen 200 40 - 3.504 ms
+2026-12-11T17:33:40.431Z [HTTP]: GET /logs/archivos 200 179 - 1.125 ms
